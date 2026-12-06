@@ -26,3 +26,14 @@
 | **4B** | **Diamond**         | **120**         | **480**      | **10** | **500**     |
 | **5**  | **Emerald**         | **140**         | **560**      | **11** | **550**     |
 | **6**  | **Stainless Steel** | **160**         | **640**      | **13** | **650**     |
+
+
+# Utility Cabinets
+
+Specialized storage for non-stackable items (gear, enchantments, potions). Items of identical stats stack together; distinct stats form new virtual slots. GUI maintains a 6 × 9 (54 slots) window with a vertical scrollbar.
+
+| Tier | Material / Variant | Base Cabinet | Base Item Limit | Advanced Cabinet | Advanced Item Limit |
+| :---: | :--- | :--- | :---: | :--- | :---: |
+| **1** | **Base (Iron)** | **Utility Cabinet** | **108** (2 × 54) | **Advanced Utility Cabinet** | **216** (4 × 54) |
+| **2** | **Gold** | **Gold Utility Cabinet** | **162** (3 × 54) | **Advanced Gold Utility Cabinet** | **378** (7 × 54) |
+| **3** | **Diamond** | **Diamond Utility Cabinet** | **324** (6 × 54) | **Advanced Diamond Utility Cabinet** | **702** (13 × 54) |
