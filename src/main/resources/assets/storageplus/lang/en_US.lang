@@ -11,3 +11,10 @@ tile.storageplus.compartment_darksteel.name=Dark Steel Compartment
 tile.storageplus.compartment_diamond.name=Diamond Compartment
 tile.storageplus.compartment_stainless_steel.name=Stainless Steel Compartment
 tile.storageplus.compartment_emerald.name=Emerald Compartment
+
+tile.storageplus.utility_cabinet.name=Utility Cabinet
+tile.storageplus.utility_cabinet_gold.name=Gold Utility Cabinet
+tile.storageplus.utility_cabinet_diamond.name=Diamond Utility Cabinet
+tile.storageplus.advanced_utility_cabinet.name=Advanced Utility Cabinet
+tile.storageplus.advanced_utility_cabinet_gold.name=Advanced Gold Utility Cabinet
+tile.storageplus.advanced_utility_cabinet_diamond.name=Advanced Diamond Utility Cabinet
