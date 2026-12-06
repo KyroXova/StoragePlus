@@ -1,0 +1,19 @@
+{
+    "variants": {
+        "facing=north": {
+            "model": "storageplus:block/advanced_utility_cabinet"
+        },
+        "facing=east": {
+            "model": "storageplus:block/advanced_utility_cabinet",
+            "y": 90
+        },
+        "facing=south": {
+            "model": "storageplus:block/advanced_utility_cabinet",
+            "y": 180
+        },
+        "facing=west": {
+            "model": "storageplus:block/advanced_utility_cabinet",
+            "y": 270
+        }
+    }
+}

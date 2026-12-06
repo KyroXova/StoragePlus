@@ -22,5 +22,17 @@ public class PacketHandler {
                 .decoder(MessageChangePage::decode)
                 .consumer(MessageChangePage::handle)
                 .add();
+
+        INSTANCE.messageBuilder(MessageCabinetScroll.class, packetId++)
+                .encoder(MessageCabinetScroll::encode)
+                .decoder(MessageCabinetScroll::decode)
+                .consumer(MessageCabinetScroll::handle)
+                .add();
+
+        INSTANCE.messageBuilder(MessageCabinetAction.class, packetId++)
+                .encoder(MessageCabinetAction::encode)
+                .decoder(MessageCabinetAction::decode)
+                .consumer(MessageCabinetAction::handle)
+                .add();
     }
 }

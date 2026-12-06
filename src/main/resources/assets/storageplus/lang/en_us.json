@@ -8,5 +8,11 @@
   "block.storageplus.compartment_darksteel": "Dark Steel Compartment",
   "block.storageplus.compartment_diamond": "Diamond Compartment",
   "block.storageplus.compartment_stainless_steel": "Stainless Steel Compartment",
-  "block.storageplus.compartment_emerald": "Emerald Compartment"
+  "block.storageplus.compartment_emerald": "Emerald Compartment",
+  "block.storageplus.utility_cabinet": "Utility Cabinet",
+  "block.storageplus.utility_cabinet_gold": "Gold Utility Cabinet",
+  "block.storageplus.utility_cabinet_diamond": "Diamond Utility Cabinet",
+  "block.storageplus.advanced_utility_cabinet": "Advanced Utility Cabinet",
+  "block.storageplus.advanced_utility_cabinet_gold": "Advanced Gold Utility Cabinet",
+  "block.storageplus.advanced_utility_cabinet_diamond": "Advanced Diamond Utility Cabinet"
 }

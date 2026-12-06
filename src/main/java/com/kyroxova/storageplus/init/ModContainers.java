@@ -13,4 +13,7 @@ public class ModContainers {
 
     public static final RegistryObject<ContainerType<ContainerCompartment>> COMPARTMENT = CONTAINERS.register(
             "compartment", () -> IForgeContainerType.create(ContainerCompartment::createClientContainer));
+
+    public static final RegistryObject<ContainerType<com.kyroxova.storageplus.cabinets.container.ContainerCabinet>> CABINET = CONTAINERS.register(
+            "cabinet", () -> IForgeContainerType.create(com.kyroxova.storageplus.cabinets.container.ContainerCabinet::createClientContainer));
 }

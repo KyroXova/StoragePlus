@@ -25,4 +25,24 @@ public class ModTileEntities {
                     ModBlocks.COMPARTMENT_EMERALD.get()
             ).build(null)
     );
+
+    public static final RegistryObject<TileEntityType<com.kyroxova.storageplus.cabinets.tile.TileEntityUtilityCabinet>> UTILITY_CABINET = TILE_ENTITIES.register(
+            "utility_cabinet",
+            () -> TileEntityType.Builder.of(
+                    com.kyroxova.storageplus.cabinets.tile.TileEntityUtilityCabinet::new,
+                    ModBlocks.UTILITY_CABINET.get(),
+                    ModBlocks.UTILITY_CABINET_GOLD.get(),
+                    ModBlocks.UTILITY_CABINET_DIAMOND.get()
+            ).build(null)
+    );
+
+    public static final RegistryObject<TileEntityType<com.kyroxova.storageplus.cabinets.tile.TileEntityAdvancedUtilityCabinet>> ADVANCED_UTILITY_CABINET = TILE_ENTITIES.register(
+            "advanced_utility_cabinet",
+            () -> TileEntityType.Builder.of(
+                    com.kyroxova.storageplus.cabinets.tile.TileEntityAdvancedUtilityCabinet::new,
+                    ModBlocks.ADVANCED_UTILITY_CABINET.get(),
+                    ModBlocks.ADVANCED_UTILITY_CABINET_GOLD.get(),
+                    ModBlocks.ADVANCED_UTILITY_CABINET_DIAMOND.get()
+            ).build(null)
+    );
 }

@@ -45,6 +45,7 @@ public class StoragePlus {
         LOGGER.info("Storage Plus (MC 1.16.5) client setup...");
         event.enqueueWork(() -> {
             ScreenManager.register(ModContainers.COMPARTMENT.get(), GuiCompartment::new);
+            ScreenManager.register(ModContainers.CABINET.get(), com.kyroxova.storageplus.cabinets.client.gui.GuiCabinet::new);
         });
     }
 }

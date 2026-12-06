@@ -30,6 +30,33 @@ public class ModBlocks {
     public static final RegistryObject<BlockCompartment> COMPARTMENT_EMERALD = BLOCKS.register(
             "compartment_emerald", () -> new BlockCompartment(CompartmentType.EMERALD));
 
+    public static final RegistryObject<com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet> UTILITY_CABINET = BLOCKS.register(
+            "utility_cabinet", () -> new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.UTILITY));
+    public static final RegistryObject<com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet> UTILITY_CABINET_GOLD = BLOCKS.register(
+            "utility_cabinet_gold", () -> new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.GOLD_UTILITY));
+    public static final RegistryObject<com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet> UTILITY_CABINET_DIAMOND = BLOCKS.register(
+            "utility_cabinet_diamond", () -> new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.DIAMOND_UTILITY));
+    public static final RegistryObject<com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet> ADVANCED_UTILITY_CABINET = BLOCKS.register(
+            "advanced_utility_cabinet", () -> new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.ADVANCED_UTILITY));
+    public static final RegistryObject<com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet> ADVANCED_UTILITY_CABINET_GOLD = BLOCKS.register(
+            "advanced_utility_cabinet_gold", () -> new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.ADVANCED_GOLD_UTILITY));
+    public static final RegistryObject<com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet> ADVANCED_UTILITY_CABINET_DIAMOND = BLOCKS.register(
+            "advanced_utility_cabinet_diamond", () -> new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.ADVANCED_DIAMOND_UTILITY));
+
+    public static RegistryObject<com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet> getCabinetBlock(com.kyroxova.storageplus.cabinets.CabinetType type) {
+        if (type == null) return UTILITY_CABINET;
+        switch (type) {
+            case GOLD_UTILITY: return UTILITY_CABINET_GOLD;
+            case DIAMOND_UTILITY: return UTILITY_CABINET_DIAMOND;
+            case ADVANCED_UTILITY: return ADVANCED_UTILITY_CABINET;
+            case ADVANCED_GOLD_UTILITY: return ADVANCED_UTILITY_CABINET_GOLD;
+            case ADVANCED_DIAMOND_UTILITY: return ADVANCED_UTILITY_CABINET_DIAMOND;
+            case UTILITY:
+            default:
+                return UTILITY_CABINET;
+        }
+    }
+
     public static RegistryObject<BlockCompartment> getCompartmentBlock(CompartmentType type) {
         switch (type) {
             case COPPER: return COMPARTMENT_COPPER;
