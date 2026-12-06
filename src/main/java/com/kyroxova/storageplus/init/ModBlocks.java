@@ -17,6 +17,7 @@ import java.util.List;
 public class ModBlocks {
 
     public static final List<BlockCompartment> COMPARTMENTS = new ArrayList<>();
+    public static final List<com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet> CABINETS = new ArrayList<>();
 
     public static BlockCompartment COMPARTMENT_WOOD;
     public static BlockCompartment COMPARTMENT_COPPER;
@@ -28,6 +29,13 @@ public class ModBlocks {
     public static BlockCompartment COMPARTMENT_STAINLESS_STEEL;
     public static BlockCompartment COMPARTMENT_EMERALD;
 
+    public static com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet UTILITY_CABINET;
+    public static com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet UTILITY_CABINET_GOLD;
+    public static com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet UTILITY_CABINET_DIAMOND;
+    public static com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet ADVANCED_UTILITY_CABINET;
+    public static com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet ADVANCED_UTILITY_CABINET_GOLD;
+    public static com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet ADVANCED_UTILITY_CABINET_DIAMOND;
+
     static {
         COMPARTMENT_WOOD = register(new BlockCompartment(CompartmentType.WOOD));
         COMPARTMENT_COPPER = register(new BlockCompartment(CompartmentType.COPPER));
@@ -38,10 +46,22 @@ public class ModBlocks {
         COMPARTMENT_DIAMOND = register(new BlockCompartment(CompartmentType.DIAMOND));
         COMPARTMENT_STAINLESS_STEEL = register(new BlockCompartment(CompartmentType.STAINLESS_STEEL));
         COMPARTMENT_EMERALD = register(new BlockCompartment(CompartmentType.EMERALD));
+
+        UTILITY_CABINET = registerCabinet(new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.UTILITY));
+        UTILITY_CABINET_GOLD = registerCabinet(new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.GOLD_UTILITY));
+        UTILITY_CABINET_DIAMOND = registerCabinet(new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.DIAMOND_UTILITY));
+        ADVANCED_UTILITY_CABINET = registerCabinet(new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.ADVANCED_UTILITY));
+        ADVANCED_UTILITY_CABINET_GOLD = registerCabinet(new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.ADVANCED_GOLD_UTILITY));
+        ADVANCED_UTILITY_CABINET_DIAMOND = registerCabinet(new com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet(com.kyroxova.storageplus.cabinets.CabinetType.ADVANCED_DIAMOND_UTILITY));
     }
 
     private static BlockCompartment register(BlockCompartment block) {
         COMPARTMENTS.add(block);
+        return block;
+    }
+
+    private static com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet registerCabinet(com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet block) {
+        CABINETS.add(block);
         return block;
     }
 
@@ -50,6 +70,11 @@ public class ModBlocks {
         for (BlockCompartment block : COMPARTMENTS) {
             event.getRegistry().register(block);
         }
+        for (com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet block : CABINETS) {
+            event.getRegistry().register(block);
+        }
         GameRegistry.registerTileEntity(TileEntityCompartment.class, new ResourceLocation("storageplus", "compartment"));
+        GameRegistry.registerTileEntity(com.kyroxova.storageplus.cabinets.tile.TileEntityUtilityCabinet.class, new ResourceLocation("storageplus", "utility_cabinet"));
+        GameRegistry.registerTileEntity(com.kyroxova.storageplus.cabinets.tile.TileEntityAdvancedUtilityCabinet.class, new ResourceLocation("storageplus", "advanced_utility_cabinet"));
     }
 }

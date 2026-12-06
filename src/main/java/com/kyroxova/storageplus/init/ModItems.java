@@ -25,5 +25,13 @@ public class ModItems {
             event.getRegistry().register(itemBlock);
             ITEMS.add(itemBlock);
         }
+        for (com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet block : ModBlocks.CABINETS) {
+            ItemBlock itemBlock = new ItemBlock(block);
+            if (block.getRegistryName() != null) {
+                itemBlock.setRegistryName(block.getRegistryName());
+            }
+            event.getRegistry().register(itemBlock);
+            ITEMS.add(itemBlock);
+        }
     }
 }

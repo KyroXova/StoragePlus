@@ -25,5 +25,15 @@ public class ClientProxy extends CommonProxy {
                 );
             }
         }
+        for (com.kyroxova.storageplus.cabinets.block.BlockUtilityCabinet block : ModBlocks.CABINETS) {
+            Item item = Item.getItemFromBlock(block);
+            if (block.getRegistryName() != null) {
+                ModelLoader.setCustomModelResourceLocation(
+                    item,
+                    0,
+                    new ModelResourceLocation(block.getRegistryName(), "inventory")
+                );
+            }
+        }
     }
 }
